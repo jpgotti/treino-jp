@@ -23,8 +23,8 @@ Início: segunda, 30/11/2026. Bloco 1 até 24/01/2027; a semana 9 (25 a 31/01) �
 - **Quando subir a carga:** fez o topo da faixa em todas as séries com as repetições sobrando? Suba na próxima sessão.
 - **Semana 1:** os exercícios novos já aparecem com uma série a menos. Os que você já faz seguem normais.
 - **Joelho:** dor até 3 de 10 durante o exercício é aceitável, se não piorar com as séries. Anote a dor ao acordar: se passar de 3, ou subir 2 pontos acima do seu normal, a próxima sessão de perna fica mais leve (menos carga, mesma técnica). A isometria na extensora pode ser feita em qualquer dia em que o joelho doer.
-- **Corrida por degraus:** são 7 sessões fixas, da mais fácil à meta de 30 min sem parar (a lista está no detalhe da corrida). Cada semana você faz um degrau só, igual na quarta e no sábado. O cartão da corrida mostra em qual você está; você mesmo muda no − e +.
-- **Quando subir:** fez as duas corridas da semana inteiras a 10 km/h, com esforço até 8, e acordou bem? Na semana seguinte, + um degrau. Esforço de 5 ou menos: pule um. Não terminou, esforço 9 ou mais, ou joelho acima de 3 ao acordar: repita o mesmo degrau. Dor num ponto do osso da canela: pare.
+- **Corrida por degraus:** um degrau é a corrida de uma semana. São 8, até a meta de 30 min sem parar a 10 km/h (a lista está no detalhe da corrida). Cada degrau tem duas partes: na quarta, a **Leve**, contínua e mais devagar, que constrói o fôlego; no sábado, os **Tiros** a 10 km/h, que treinam a velocidade da meta. O cartão da corrida mostra em qual degrau você está; você mesmo muda no − e +.
+- **Quando subir:** fez os tiros do sábado inteiros a 10 km/h, com esforço até 8, e acordou bem? Na semana seguinte, + um degrau. Esforço de 5 ou menos: pule um. Não terminou, esforço 9 ou mais, ou joelho acima de 3 ao acordar: repita o mesmo degrau. Dor num ponto do osso da canela: pare.
 - **Esteira:** 1% de inclinação. A meta é 10 km/h por 30 min (6:00 por km).
 - **Apple Watch:** zonas de frequência cardíaca no modo manual, com a zona 2 entre 114 e 133.
 - **Esforço:** no fim de cada sessão, anote de 0 a 10.
@@ -162,13 +162,14 @@ Como fazer:
 
 ## Corrida — Degraus
 
-- Correr 5 min e andar 1 min, 4 vezes
-- Correr 8 min e andar 1 min, 3 vezes
-- Correr 12 min, andar 1 min, correr mais 12 min
-- Correr 15 min, andar 1 min, correr mais 10 min
-- Correr 20 min sem parar
-- Correr 25 min sem parar
-- Correr 30 min sem parar: 5 km a 10 km/h
+- Leve: 20 min · Tiros: 5 × 3 min, andando 1 min 30 s
+- Leve: 25 min · Tiros: 4 × 5 min, andando 1 min 30 s
+- Leve: 30 min · Tiros: 3 × 7 min, andando 1 min 30 s
+- Leve: 30 min · Tiros: 2 × 10 min, andando 2 min
+- Leve: 35 min · Tiros: 2 × 12 min, andando 1 min
+- Leve: 35 min · Tiros: 20 min sem parar
+- Leve: 35 min · Tiros: 25 min sem parar
+- Leve: 30 min · Tiros: 30 min sem parar, os 5 km
 
 ## Segunda — Perna A
 
@@ -364,17 +365,17 @@ Corrida de manhã. Musculação pelo menos 3 h depois.
 
 ### Corrida
 
-#### Corrida na esteira
+#### Corrida leve
 Dose: 1 sessão
 Registro: degrau
-Busca: run walk method treadmill
+Busca: easy run heart rate treadmill
 Como fazer:
 1. 5 minutos andando a 6 km/h para aquecer.
-2. A sessão do seu degrau (está no cartão), a 10 km/h nos trechos de corrida: o que sobe é o tempo, não a velocidade. Esforço 7 de 10: a última repetição tem de custar. Passou de 8, desça para 9,5 km/h e mantenha o tempo.
-3. Nos trechos de caminhada, ande rápido, a 6 km/h. Não pare.
+2. A parte "Leve" do seu degrau, sem parar. Comece a 8,5 km/h.
+3. A frequência cardíaca tem de parar de subir e ficar até 165, dando para falar frases curtas. Passou de 165: baixe 0,5 km/h. Esforço 5 ou 6.
 4. 5 minutos andando para terminar.
-Atenção: o teste já foi feito em 29/11 (10 min seguidos a 10 km/h, esforço 7). Os degraus começam dali.
-Evolução: passos curtos e rápidos poupam o joelho. Olhe a cadência no relógio e tente uns 5% a mais que a sua.
+Atenção: no teste de 29/11, 10 min a 10 km/h levaram a frequência a 188, quase o máximo. Por isso a quarta é mais devagar: é ela que faz os 10 km/h ficarem leves depois.
+Evolução: quando a frequência ficar abaixo de 155 no tempo inteiro, suba 0,5 km/h na velocidade da corrida leve.
 
 ### Treino
 
@@ -667,15 +668,16 @@ Mobilidade antes da corrida.
 
 ### Corrida
 
-#### Corrida na esteira
+#### Tiros na esteira
 Dose: 1 sessão
 Registro: degrau
-Busca: run walk method treadmill
+Busca: treadmill interval run
 Como fazer:
 1. 5 minutos andando a 6 km/h para aquecer.
-2. A sessão do seu degrau (está no cartão), a 10 km/h nos trechos de corrida: o que sobe é o tempo, não a velocidade. Esforço 7 de 10: a última repetição tem de custar. Passou de 8, desça para 9,5 km/h e mantenha o tempo.
-3. Nos trechos de caminhada, ande rápido, a 6 km/h. Não pare.
+2. A parte "Tiros" do seu degrau, a 10 km/h. Esforço 7 a 8: o último tiro tem de custar.
+3. Entre os tiros, ande rápido, a 6 km/h. Não pare.
 4. 5 minutos andando para terminar.
+Atenção: não deu para fechar um tiro a 10 km/h? Termine o tempo a 9,5 e repita o degrau na semana seguinte.
 Evolução: passos curtos e rápidos poupam o joelho. Olhe a cadência no relógio e tente uns 5% a mais que a sua.
 
 ### Abdômen
