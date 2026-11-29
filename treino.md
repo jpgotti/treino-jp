@@ -23,7 +23,7 @@ Início: segunda, 30/11/2026. Bloco 1 até 24/01/2027; a semana 9 (25 a 31/01) �
 - **Quando subir a carga:** fez o topo da faixa em todas as séries com as repetições sobrando? Suba na próxima sessão.
 - **Semana 1:** os exercícios novos já aparecem com uma série a menos. Os que você já faz seguem normais.
 - **Joelho:** dor até 3 de 10 durante o exercício é aceitável, se não piorar com as séries. Anote a dor ao acordar: se passar de 3, ou subir 2 pontos acima do seu normal, a próxima sessão de perna fica mais leve (menos carga, mesma técnica). A isometria na extensora pode ser feita em qualquer dia em que o joelho doer.
-- **Corrida:** suba de degrau quando fez as duas corridas da semana e acordou bem no dia seguinte. Esforço de 5 ou menos com a manhã limpa: pule um degrau. Dor num ponto do osso da canela: pare.
+- **Corrida:** suba de degrau quando fez as duas corridas da semana e acordou bem no dia seguinte. Esforço de 5 ou menos com a manhã limpa: pule um degrau. Dor num ponto do osso da canela: pare. Joelho acima de 3 ao acordar: repita o degrau, sem subir.
 - **Esteira:** 1% de inclinação. A meta é 10 km/h por 30 min (6:00 por km).
 - **Apple Watch:** zonas de frequência cardíaca no modo manual, com a zona 2 entre 114 e 133.
 - **Esforço:** no fim de cada sessão, anote de 0 a 10.
@@ -161,15 +161,13 @@ Como fazer:
 
 ## Corrida — Degraus
 
-- Correr 1 min e andar 2 min, 8 vezes
-- Correr 2 min e andar 2 min, 6 vezes
-- Correr 3 min e andar 1 min 30 s, 6 vezes
 - Correr 5 min e andar 1 min, 4 vezes
 - Correr 8 min e andar 1 min, 3 vezes
 - Correr 12 min, andar 1 min, correr mais 12 min
+- Correr 15 min, andar 1 min, correr mais 10 min
 - Correr 20 min sem parar
-- Correr 25 a 30 min sem parar
-- Correr 5 km sem parar, em qualquer velocidade
+- Correr 25 min sem parar
+- Correr 30 min sem parar: 5 km a 10 km/h
 
 ## Segunda — Perna A
 
@@ -371,10 +369,10 @@ Registro: degrau
 Busca: run walk method treadmill
 Como fazer:
 1. 5 minutos andando a 6 km/h para aquecer.
-2. A sessão do degrau. Nos trechos de corrida, esforço 7 de 10: a última repetição tem de custar.
+2. A sessão do degrau, a 10 km/h nos trechos de corrida: o que sobe é o tempo, não a velocidade. Esforço 7 de 10: a última repetição tem de custar. Passou de 8, desça para 9,5 km/h e mantenha o tempo.
 3. Nos trechos de caminhada, ande rápido, a 6 km/h. Não pare.
 4. 5 minutos andando para terminar.
-Atenção: na quarta 02/12, a sessão é o teste. Depois do aquecimento, corra a 9 km/h até precisar andar e anote o tempo. Menos de 5 min: degrau 1. De 5 a 15 min: degrau 3. Mais de 15 min: degrau 5.
+Atenção: o teste já foi feito em 29/11 (10 min seguidos a 10 km/h, esforço 7). Os degraus começam dali.
 Evolução: passos curtos e rápidos poupam o joelho. Olhe a cadência no relógio e tente uns 5% a mais que a sua.
 
 ### Treino
@@ -674,7 +672,7 @@ Registro: degrau
 Busca: run walk method treadmill
 Como fazer:
 1. 5 minutos andando a 6 km/h para aquecer.
-2. A sessão do degrau. Nos trechos de corrida, esforço 7 de 10: a última repetição tem de custar.
+2. A sessão do degrau, a 10 km/h nos trechos de corrida: o que sobe é o tempo, não a velocidade. Esforço 7 de 10: a última repetição tem de custar. Passou de 8, desça para 9,5 km/h e mantenha o tempo.
 3. Nos trechos de caminhada, ande rápido, a 6 km/h. Não pare.
 4. 5 minutos andando para terminar.
 Evolução: passos curtos e rápidos poupam o joelho. Olhe a cadência no relógio e tente uns 5% a mais que a sua.
